@@ -1,0 +1,5 @@
+.venv/
+.claude/
+cru_climate_data.csv
+__pycache__/
+*.pyc
